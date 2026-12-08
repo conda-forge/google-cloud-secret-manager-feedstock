@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-secret-manager
-  version: "2.33.0"
+  version: "2.34.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_secret_manager-${{ version }}.tar.gz
-  sha256: d94deb78a4f12b7edc4978cb5a41c9f4b66d77662cfd5897ecf57a19a0b3e8fb
+  sha256: c984bc48ae7ccdb2d2529746223c12398996e63cbe510341f56389c9897e8120
 
 build:
   number: 0
